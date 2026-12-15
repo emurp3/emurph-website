@@ -130,7 +130,7 @@ section{padding-block:clamp(72px,11vw,128px)}
 @media (max-width:760px){.film-grid{grid-template-columns:1fr}.film-poster{max-width:340px}}
 .film h2{font-size:clamp(2.4rem,6vw,4rem);font-weight:700}
 .film h2 .script{display:block;font-family:var(--script);font-weight:400;color:var(--gold-hi);font-size:1.1em;line-height:1}
-.film .doors{font-family:var(--display);font-size:1.15rem;color:var(--gold-hi);letter-spacing:.03em}.reserve{margin-top:6px}.reserve summary{list-style:none;cursor:pointer}.reserve summary::-webkit-details-marker{display:none}.reserve form{display:grid;gap:12px;margin-top:18px;max-width:460px}.reserve label{display:grid;gap:6px;font-size:.68rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--fur-dim)}.reserve input{padding:12px 14px;border:1px solid var(--line);background:rgba(13,9,7,.65);color:var(--fur);font:inherit;border-radius:8px}.reserve input:focus{border-color:var(--gold);outline:none}.reserve .fine{font-size:.85rem;color:var(--fur-dim);letter-spacing:0;text-transform:none;font-weight:400}.vol .btn{justify-self:start;margin-top:8px}.film .tagline{font-family:var(--display);font-size:clamp(1.1rem,2.6vw,1.5rem);color:var(--gold-hi);letter-spacing:.04em}
+.vol .btn{justify-self:start;margin-top:8px}.film .tagline{font-family:var(--display);font-size:clamp(1.1rem,2.6vw,1.5rem);color:var(--gold-hi);letter-spacing:.04em}
 .film p{margin:0;color:var(--fur);max-width:60ch}
 
 /* STREAM */
@@ -302,21 +302,21 @@ footer .brand{font-size:1.6rem}
 <section class="film" id="film">
   <div class="wrap">
     <div class="film-grid">
-      <figure class="film-poster"><img src="assets/gabes-return-poster.jpg" alt="Gabe's Return movie poster: Two empty chairs. One Christmas miracle. December 13, 2026, Galleria Mall Cinemas, 3:00 PM, one showing." width="1000" height="1500" loading="lazy"></figure>
+      <figure class="film-poster"><img src="assets/gabes-return-poster.jpg" alt="Original premiere poster for Gabe's Return: Two empty chairs. One Christmas miracle." width="1000" height="1500" loading="lazy"></figure>
       <div class="film-info">
-      <div class="eyebrow">The film · One showing only</div>
+      <div class="eyebrow">The film</div>
       <h2><span class="script">Gabe's</span>Return</h2>
       <div class="tagline">Two empty chairs. One Christmas miracle.</div>
-      <p>EMurph's Christmas drama premieres Sunday, December 13, 2026 at Galleria Mall Cinemas in Centerville, GA.</p> <p class="doors"><strong>Doors 2:30 PM, show 3 PM, $7 at the door</strong></p> <details class="reserve"><summary class="btn btn-gold">Reserve Your Seat</summary><form action="mailto:emurp3@gmail.com?subject=Gabe%27s%20Return%20-%20Seat%20Reservation" method="post" enctype="text/plain"><label>Your name<input type="text" name="Name" required></label><label>Email<input type="email" name="Email" required></label><label>Seats<input type="number" name="Seats" min="1" max="10" value="2" required></label><button class="btn btn-gold" type="submit">Send Reservation Request</button><p class="fine">We will confirm your seats by email.</p></form></details>
+      <p>EMurph's Christmas drama premiered December 13, 2026, at Galleria Mall Cinemas in Centerville, GA.</p>
+      <a class="btn btn-gold" href="#film-teaser">Watch the teaser</a>
       <dl class="facts">
         <div><dt>Premiere</dt><dd>Dec 13, 2026</dd></div>
-        <div><dt>Time</dt><dd>3:00 PM</dd></div>
         <div><dt>Runtime</dt><dd>1h 20m</dd></div>
       </dl>
       </div>
     </div>
-    <div class="film-teaser">
-      <h3>Watch the teaser</h3>
+    <div class="film-teaser" id="film-teaser">
+      <h3>Original premiere teaser</h3>
       <video controls playsinline preload="metadata" poster="assets/gabes-return-teaser-poster.jpg">
         <source src="assets/gabes-return-teaser.mp4" type="video/mp4">
       </video>
@@ -345,15 +345,9 @@ footer .brand{font-size:1.6rem}
     <div class="sec-head">
       <div class="eyebrow">Official merch</div>
       <h2>Wear the Movement</h2>
-      <p>The Juneteenth: Crabs, Chains &amp; Orange Kings collection is still in the store. Album art on premium materials, with every markup dollar going straight to the artist.</p>
+      <p>Shop official EMurph gear and album merchandise.</p>
     </div>
-    <div class="merch-grid">
-      <a class="item" href="https://distrokid.com/hyperfollow/emurph/emurphs-christmas-2026-vol-3-the-grown-folks-edition/product/1281778-juneteenth-crabs-chains-and-orange-kings-unisex-t-shirt" target="_blank" rel="noopener"><strong>Unisex T-Shirt</strong><span>$25</span></a>
-      <a class="item" href="https://distrokid.com/hyperfollow/emurph/emurphs-christmas-2026-vol-3-the-grown-folks-edition/product/1281780-juneteenth-crabs-chains-and-orange-kings-women-s-cut-t-shirt" target="_blank" rel="noopener"><strong>Women's T-Shirt</strong><span>$27</span></a>
-      <a class="item" href="https://distrokid.com/hyperfollow/emurph/emurphs-christmas-2026-vol-3-the-grown-folks-edition/product/1281781-juneteenth-crabs-chains-and-orange-kings-tote-bag" target="_blank" rel="noopener"><strong>Tote Bag</strong><span>$26</span></a>
-      <a class="item" href="https://distrokid.com/hyperfollow/emurph/emurphs-christmas-2026-vol-3-the-grown-folks-edition/product/1281779-juneteenth-crabs-chains-and-orange-kings-ceramic-mug" target="_blank" rel="noopener"><strong>Ceramic Mug</strong><span>$13</span></a>
-    </div>
-    <div class="more"><a class="btn btn-ghost" href="https://distrokid.com/hyperfollow/emurph/emurphs-christmas-2026-vol-3-the-grown-folks-edition/" target="_blank" rel="noopener">View full store</a></div>
+    <div class="more"><a class="btn btn-gold" href="https://direct.distrokid.com/emurph/" target="_blank" rel="noopener">Shop EMurph merch</a></div>
   </div>
 </section>
 
